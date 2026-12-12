@@ -27,7 +27,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.jhaiian.clint"
+        applicationId = "com.darknes.browsers.dl"
         minSdk = 26
         targetSdk = 37
         versionCode = 49
